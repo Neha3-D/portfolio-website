@@ -148,6 +148,18 @@ function App() {
     View my resume ↗
   </a>
 </div>
+=======
+            <h1> <em> Hello I'm, <br /></em><em> Neha Rani Daimary</em></h1>
+            <p className='heading'><em>Aspiring software Developer | MCA Graduate</em></p>
+            <p className="hero-description">I'm an MCA graduate passonate about technologies, web development, frontend develeopment and creating meaningful digital experiences. I enjoy building user-friendly digital experiences, web applications, learning new technologies and developing practical solutions. i'm eager to contribute my knowledge, grow professionally, embrace new challenges and create meaningful digital solutions.</p>
+            <div className="hero-actions">
+              <a className="button button-dark" href="#projects">Explore my work <Arrow /></a>
+              <a className="text-link" href="/portfolio-website/resume.pdf" target="_blank" rel="noopener noreferrer">View Resume <Arrow /></a>
+            </div>
+            <div className="hero-meta">
+              <span>BASED IN BENGALURU, INDIA</span>
+              <span>PORTFOLIO</span>
+            </div>
           </div>
         </div>
 
